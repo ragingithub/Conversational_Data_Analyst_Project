@@ -7,14 +7,14 @@ import {
   type QueryFilter,
   type QuerySort,
 } from '@cda/shared';
-import { InvalidQueryPlanException } from '../../../common/exceptions/analytics.exceptions';
-import { DatasetRegistryService } from '../../semantic-layer/dataset-registry';
+import { InvalidQueryPlanException } from '../../common/exceptions/analytics.exceptions';
+import { DatasetRegistryService } from '../semantic-layer/dataset-registry';
 import type {
   DatasetDefinition,
   DimensionDefinition,
   MetricDefinition,
   TableJoinDefinition,
-} from '../../semantic-layer/types/semantic.types';
+} from '../semantic-layer/types/semantic.types';
 
 export interface ValidatedFilter {
   dimension: DimensionDefinition;

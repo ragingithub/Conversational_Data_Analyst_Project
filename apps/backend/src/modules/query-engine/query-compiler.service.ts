@@ -1,6 +1,6 @@
 import { Injectable } from '@nestjs/common';
 import type { RelativeDatePreset, ValueFormat } from '@cda/shared';
-import { QuerySecurityException } from '../../../common/exceptions/analytics.exceptions';
+import { QuerySecurityException } from '../../common/exceptions/analytics.exceptions';
 import type { ValidatedFilter, ValidatedQueryPlan } from './query-validator.service';
 
 export interface CompiledColumnMeta {

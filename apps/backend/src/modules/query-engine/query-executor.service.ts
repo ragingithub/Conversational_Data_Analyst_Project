@@ -1,10 +1,10 @@
 import { Injectable, Logger } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
-import { DatabaseService } from '../../../database/database.service';
+import { DatabaseService } from '../../database/database.service';
 import {
   DatabaseUnavailableException,
   QueryTimeoutException,
-} from '../../../common/exceptions/analytics.exceptions';
+} from '../../common/exceptions/analytics.exceptions';
 import type { CompiledColumnMeta, CompiledQuery } from './query-compiler.service';
 
 export interface QueryExecutionResult {

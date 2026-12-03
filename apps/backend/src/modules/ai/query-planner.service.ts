@@ -5,9 +5,9 @@ import {
   type DatasetId,
   type QueryPlanResult,
 } from '@cda/shared';
-import { normalizeAndInspectQuestion } from '../../../common/utils/prompt-sanitizer';
-import { AIProviderException } from '../../../common/exceptions/analytics.exceptions';
-import { DatasetRegistryService } from '../../semantic-layer/dataset-registry';
+import { normalizeAndInspectQuestion } from '../../common/utils/prompt-sanitizer';
+import { AIProviderException } from '../../common/exceptions/analytics.exceptions';
+import { DatasetRegistryService } from '../semantic-layer/dataset-registry';
 import {
   AI_PROVIDER_TOKEN,
   type ConversationContextTurn,
